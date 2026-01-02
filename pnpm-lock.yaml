@@ -36,7 +36,7 @@ importers:
         version: 7.28.0(@babel/core@7.28.5)
       '@discourse/lint-configs':
         specifier: ^2.36.0
-        version: 2.36.0(ember-template-lint@7.9.3)(eslint@9.39.2(jiti@2.4.2))(postcss@8.5.6)(prettier@3.7.3)(stylelint@16.26.1(typescript@5.9.3))
+        version: 2.36.0(ember-template-lint@7.9.3)(eslint@9.39.2(jiti@2.4.2))(postcss@8.5.6)(prettier@3.7.4)(stylelint@16.26.1(typescript@5.9.3))
       '@discourse/moment-timezone-names-translations':
         specifier: ^1.0.0
         version: 1.0.0
@@ -51,7 +51,7 @@ importers:
         version: 2.0.8
       '@rdil/parallel-prettier':
         specifier: ^3.0.0
-        version: 3.0.0(prettier@3.7.3)
+        version: 3.0.0(prettier@3.7.4)
       '@swc/core':
         specifier: ^1.15.7
         version: 1.15.7
@@ -95,8 +95,8 @@ importers:
         specifier: 1.57.0
         version: 1.57.0
       prettier:
-        specifier: 3.7.3
-        version: 3.7.3
+        specifier: 3.7.4
+        version: 3.7.4
       puppeteer-core:
         specifier: ^24.34.0
         version: 24.34.0
@@ -7592,8 +7592,8 @@ packages:
     engines: {node: '>=10.13.0'}
     hasBin: true
 
-  prettier@3.7.3:
-    resolution: {integrity: sha512-QgODejq9K3OzoBbuyobZlUhznP5SKwPqp+6Q6xw6o8gnhr4O85L2U915iM2IDcfF2NPXVaM9zlo9tdwipnYwzg==}
+  prettier@3.7.4:
+    resolution: {integrity: sha512-v6UNi1+3hSlVvv8fSaoUbggEM5VErKmmpGA7Pl3HF8V6uKY7rvClBOJlH6yNwQtfTueNkGVpOv/mtWL9L4bgRA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -9210,6 +9210,7 @@ packages:
   whatwg-encoding@3.1.1:
     resolution: {integrity: sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==}
     engines: {node: '>=18'}
+    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
   whatwg-mimetype@4.0.0:
     resolution: {integrity: sha512-QaKxh0eNIi2mE9p2vEdzfagOKHCcj1pJ56EEHGQOVxp8r9/iszLUUV7v89x9O1p/T+NlTM5W7jW6+cz4Fq1YVg==}
@@ -10253,7 +10254,7 @@ snapshots:
 
   '@discourse/itsatrap@2.0.10': {}
 
-  '@discourse/lint-configs@2.36.0(ember-template-lint@7.9.3)(eslint@9.39.2(jiti@2.4.2))(postcss@8.5.6)(prettier@3.7.3)(stylelint@16.26.1(typescript@5.9.3))':
+  '@discourse/lint-configs@2.36.0(ember-template-lint@7.9.3)(eslint@9.39.2(jiti@2.4.2))(postcss@8.5.6)(prettier@3.7.4)(stylelint@16.26.1(typescript@5.9.3))':
     dependencies:
       '@babel/core': 7.28.5(supports-color@8.1.1)
       '@babel/eslint-parser': 7.28.5(@babel/core@7.28.5)(eslint@9.39.2(jiti@2.4.2))
@@ -10267,8 +10268,8 @@ snapshots:
       eslint-plugin-simple-import-sort: 12.1.1(eslint@9.39.2(jiti@2.4.2))
       eslint-plugin-sort-class-members: 1.21.0(eslint@9.39.2(jiti@2.4.2))
       globals: 16.5.0
-      prettier: 3.7.3
-      prettier-plugin-ember-template-tag: 2.1.2(prettier@3.7.3)
+      prettier: 3.7.4
+      prettier-plugin-ember-template-tag: 2.1.2(prettier@3.7.4)
       stylelint: 16.26.1(typescript@5.9.3)
       stylelint-config-standard: 39.0.1(stylelint@16.26.1(typescript@5.9.3))
       stylelint-config-standard-scss: 16.0.0(postcss@8.5.6)(stylelint@16.26.1(typescript@5.9.3))
@@ -11447,14 +11448,14 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  '@rdil/parallel-prettier@3.0.0(prettier@3.7.3)':
+  '@rdil/parallel-prettier@3.0.0(prettier@3.7.4)':
     dependencies:
       chalk: 4.1.2
       commander: 7.2.0
       glob-stream: 7.0.0
       ignore: 5.3.2
       ora: 5.4.1
-      prettier: 3.7.3
+      prettier: 3.7.4
       rxjs: 6.6.7
 
   '@rollup/browser@4.54.0':
@@ -17451,17 +17452,17 @@ snapshots:
       fake-xml-http-request: 2.1.2
       route-recognizer: 0.3.4
 
-  prettier-plugin-ember-template-tag@2.1.2(prettier@3.7.3):
+  prettier-plugin-ember-template-tag@2.1.2(prettier@3.7.4):
     dependencies:
       '@babel/core': 7.28.5(supports-color@8.1.1)
       content-tag: 4.0.0
-      prettier: 3.7.3
+      prettier: 3.7.4
     transitivePeerDependencies:
       - supports-color
 
   prettier@2.8.8: {}
 
-  prettier@3.7.3: {}
+  prettier@3.7.4: {}
 
   printf@0.6.1: {}
 
